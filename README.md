@@ -54,7 +54,7 @@ Logo: the profile picture only shows the mark small (about 160px), so the sombre
 - [ ] Help the client create a free Cloudflare account in their name; connect this repo to Cloudflare Pages on their account (production branch main, no build command, output = repo root) and add their domain to the Pages project
 - [ ] Swap the GitHub Pages URL for the real domain everywhere: canonical, og tags, JSON-LD, sitemap.xml, robots.txt, the form's `_next`
 - [ ] Switch the form from the team's email to the client's and activate FormSubmit
-- [ ] Confirm the phone (07839 702558) and email. The page lists cristovao.santos2415@gmail.com under contact info; its "Send email" button uses amigos2017@yahoo.com. The site uses the gmail one.
+- [ ] Phone numbers are deliberately left off the site (Toby's call); the header, hero and mobile bar use Message us and directions instead. Confirm the email. The page lists cristovao.santos2415@gmail.com under contact info; its "Send email" button uses amigos2017@yahoo.com. The site uses the gmail one.
 - [ ] Confirm opening hours: the pack only says "9pm nightly". Get closing times (and any closed nights) and add them.
 - [ ] Get the client to sign off the drinks wording, the DJ line-up (Sisco and Redeye, from past posters). Prices are deliberately left off the site (Toby's call); the pack had £14 for the bucket
 - [ ] Assumptions: the review quote is shown exactly as written; "Gordans gin" / "Morgans spiced gold" were corrected to Gordon's / Morgan's.
