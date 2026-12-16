@@ -15,7 +15,7 @@
   const onScroll = () => {
     const y = window.scrollY;
     header && header.classList.toggle('is-scrolled', y > 24);
-    bar && bar.classList.toggle('show', y > 260);
+    bar && bar.classList.toggle('show', y > window.innerHeight * 0.7);
   };
   window.addEventListener('scroll', onScroll, { passive: true });
   onScroll();
@@ -38,7 +38,7 @@
   }
 
   /* reveals */
-  const targets = document.querySelectorAll('.rv, .draw:not(.hero-draw), .reveal-oval');
+  const targets = document.querySelectorAll('.rv, .draw:not(.hero-draw), .reveal-oval, .reveal-curtain');
   if ('IntersectionObserver' in window && !reduce) {
     const io = new IntersectionObserver(entries => entries.forEach(en => {
       if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); }
@@ -162,4 +162,15 @@
 
   const yr = document.getElementById('year');
   if (yr) yr.textContent = new Date().getFullYear();
+})();
+
+/* draggable photo strip */
+(() => {
+  const s = document.querySelector('.strip');
+  if (!s || !window.matchMedia('(pointer: fine)').matches) return;
+  let down = false, x0 = 0, l0 = 0, moved = false;
+  s.addEventListener('pointerdown', e => { down = true; moved = false; x0 = e.clientX; l0 = s.scrollLeft; s.classList.add('dragging'); });
+  window.addEventListener('pointermove', e => { if (!down) return; const dx = e.clientX - x0; if (Math.abs(dx) > 3) moved = true; s.scrollLeft = l0 - dx; });
+  window.addEventListener('pointerup', () => { down = false; s.classList.remove('dragging'); });
+  s.addEventListener('click', e => { if (moved) e.preventDefault(); }, true);
 })();

@@ -5,6 +5,8 @@ module.exports = {
     extend: {
       colors: {
         // brand: the deep night blue that fills the Facebook banner (cover.png, 56% of pixels)
+        // club: the banner's night blue taken almost to black, for the dark club grounds
+        club: '#0b0a1a',
         night: { DEFAULT: '#161435', deep: '#0e0d24', soft: '#232056', line: '#34307a' },
         // action: the lime of the AMIGOS lettering and the sombrero skull mark (profile.jpg)
         lime: { DEFAULT: '#c3fc87', soft: '#dcfdb8', deep: '#3f6a12' },
