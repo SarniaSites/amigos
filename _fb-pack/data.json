@@ -1,0 +1,400 @@
+{
+  "meta": {
+    "pageUrl": "https://www.facebook.com/amigosgsy",
+    "collectedAt": "2026-12-16T12:31:36.179Z",
+    "tool": "FB Site Grabber 2.0.0",
+    "options": {
+      "maxPosts": 40,
+      "maxPhotos": 40,
+      "hiRes": true,
+      "reviews": true,
+      "ship": true,
+      "build": false
+    }
+  },
+  "notes": null,
+  "header": {
+    "cover": "https://scontent-lhr6-1.xx.fbcdn.net/v/t39.30808-6/338974102_171939912387879_84310934283194330_n.png?stp=dst-png&cstp=mx1640x924&ctp=s1640x924&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=cc71e4&_nc_ohc=u93B1nVsv4YQ7kNvwFxZbrF&_nc_oc=AdpMhm5xXMOSBIQctvRJZwmj7w7dM0fvzWifoPb5AjdOwaXZJoLRlY18Pn3CTEkh4mg&_nc_zt=23&_nc_ht=scontent-lhr6-1.xx&_nc_gid=etV-vhWMxVvx0GQLjjdK7A&_nc_ss=7b3a8&oh=00_AQWB-5SeToMr0OojzrERxG2qsax4AiSJ7bW2kz1fBxOQMg&oe=6B2872C2",
+    "coverHref": "https://www.facebook.com/photo/?fbid=678579117602260&set=a.393596612767180",
+    "loginWall": false,
+    "name": "Amigos",
+    "ogDescription": "",
+    "ogImage": "",
+    "ogTitle": "",
+    "pfp": "https://scontent-lhr11-1.xx.fbcdn.net/v/t39.30808-1/909513487_1768076261985868_2114834990652748390_n.avif?stp=dst-jpg_tt6&cstp=mx800x800&ctp=s480x480&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=2d3e12&_nc_ohc=o1A6cgC0xXEQ7kNvwHs6i7e&_nc_oc=AdrMhj4wuNStGGoM4KgmTfb-9QnLqF1TrVlghVoH8KaTYZxGZ2-H3ieJpGUW_ZJt3T0&_nc_zt=24&_nc_ht=scontent-lhr11-1.xx&_nc_gid=etV-vhWMxVvx0GQLjjdK7A&_nc_ss=7b3a8&oh=00_AQWYJ4rwR3kiJ0_2jUGcx_qu7tGNAtC8hcLfBle56N7B-Q&oe=6B2869AC",
+    "pfpHref": "https://www.facebook.com/photo/?fbid=435365981923576&set=a.393596616100513",
+    "text": "Amigos\n2.1K followers • 19 following\nSend Email\nSearch this Page\nAmigos a fiesta filled madhouse bursting with positivity and good times. Everyone walks in as an equ\nBar\n\n· ££",
+    "url": "https://www.facebook.com/amigosgsy"
+  },
+  "intro": {
+    "links": [
+      "https://www.facebook.com/photo/?fbid=678579117602260&set=a.393596612767180",
+      "https://www.facebook.com/photo/?fbid=435365981923576&set=a.393596616100513&__tn__=%3C",
+      "https://www.facebook.com/amigosgsy/followers/",
+      "https://www.facebook.com/amigosgsy/following/",
+      "mailto:amigos2017@yahoo.com",
+      "https://www.facebook.com/amigosgsy/",
+      "https://www.facebook.com/amigosgsy/about",
+      "https://www.facebook.com/amigosgsy/reels_tab",
+      "https://www.facebook.com/amigosgsy/photos",
+      "https://www.facebook.com/amigosgsy/followers",
+      "https://www.facebook.com/amigosgsy",
+      "https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.bing.com%2Fmaps%2Fdefault.aspx%3Fv%3D2%26pc%3DFACEBK%26mid%3D8100%26where1%3D49.457632800975%252C%2520-2.5354633272887%26FORM%3DFBKPL1%26name%3D49%2520North%2520Plantation%252C%2520St%2520Peter%2520Port%252C%2520Guernsey%252C%2520Guernsey%252C%2520GY1%25202LH%26mkt%3Den-GB%26fbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgFicmlkETFPUVRSTk9nbjZJQUkwTDBlc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHxl382rrU-OqjOtVmtHoCEFru8_Wk2NX0Khd8jMYqUmDHqgd7ubxveWOa0eF_aem_mlvekl5dUP5ks_9ro4QvuA&h=AUA3CVatK_bv80b8lZvqZPzVurQvtCKErKtU1qhDp4RM1v2F5E9VyhBp7F3VKRsDGtOghLuJ0RCI9jkN6ngifWOTEtAQozvrP6OLAdG-BNXGDrOIUtS4k796-BEABR9tR_hlN1f4dQ",
+      "https://l.facebook.com/l.php?u=http%3A%2F%2FAmigos.gg%2F%3Ffbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgFicmlkETFPUVRSTk9nbjZJQUkwTDBlc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABH--wREiXqrVa5kgfHyBTtBHQuztDfBjgKAS_L4uKWoNlCoPCHIHz2Lt6wx9i_aem_DMANzICMY6OAwWEazvMUSA&h=AUBe6oDJHKzvMLaH24kgKNKEe2ujcnG7ynvbLCf9qhdx6htu2CJlJTYhMWsVJmSDTjUBn-aQlKOlqoUn4KQ1SWUi8en3M7Ya_1IBACCngUM7XdaN285hHFvPMAU4Ds3rbfM-eEwIrw",
+      "mailto:cristovao.santos2415@gmail.com",
+      "https://www.facebook.com/amigosgsy/photos",
+      "https://www.facebook.com/amigosgsy/photos",
+      "https://www.facebook.com/photo/?fbid=1585381756921987&set=pb.100063505335676.-2207520000",
+      "https://www.facebook.com/photo/?fbid=1585379696922193&set=pb.100063505335676.-2207520000",
+      "https://www.facebook.com/photo/?fbid=1428969219229909&set=pb.100063505335676.-2207520000",
+      "https://www.facebook.com/photo/?fbid=1428878579238973&set=pb.100063505335676.-2207520000",
+      "https://www.facebook.com/photo/?fbid=950496190410550&set=pb.100063505335676.-2207520000",
+      "https://www.facebook.com/photo/?fbid=946122224181280&set=pb.100063505335676.-2207520000",
+      "https://www.facebook.com/photo/?fbid=863718782421625&set=pb.100063505335676.-2207520000",
+      "https://www.facebook.com/photo/?fbid=858660616260775&set=pb.100063505335676.-2207520000",
+      "https://www.facebook.com/photo/?fbid=858617589598411&set=pb.100063505335676.-2207520000",
+      "https://www.facebook.com/legal/terms/information_about_page_insights_data",
+      "https://www.facebook.com/privacy/policy/?entry_point=comet_dropdown",
+      "https://www.facebook.com/policies?ref=pf",
+      "https://www.facebook.com/business/",
+      "https://www.facebook.com/help/568137493302217",
+      "https://www.facebook.com/policies/cookies/"
+    ],
+    "text": "Details\n100% recommend (13 reviews)\n££\nClosed now\n49 North Plantation, St Peter Port, Guernsey, Guernsey, GY1 2LH\nLinks\namigos.gg\nContact info\n+44 7839 702558\ncristovao.santos2415@gmail.com\nPhotos"
+  },
+  "about": [
+    {
+      "section": "About",
+      "links": [
+        "https://www.facebook.com/photo/?fbid=678579117602260&set=a.393596612767180",
+        "https://www.facebook.com/photo/?fbid=435365981923576&set=a.393596616100513&__tn__=%3C",
+        "https://www.facebook.com/amigosgsy/followers/",
+        "https://www.facebook.com/amigosgsy/following/",
+        "mailto:amigos2017@yahoo.com",
+        "https://www.facebook.com/amigosgsy/",
+        "https://www.facebook.com/amigosgsy/about",
+        "https://www.facebook.com/amigosgsy/reels_tab",
+        "https://www.facebook.com/amigosgsy/photos",
+        "https://www.facebook.com/amigosgsy/followers",
+        "https://www.facebook.com/amigosgsy",
+        "https://www.facebook.com/amigosgsy/directory_intro",
+        "https://www.facebook.com/amigosgsy/directory_category",
+        "https://www.facebook.com/amigosgsy/directory_basic_info",
+        "https://www.facebook.com/amigosgsy/directory_links",
+        "https://www.facebook.com/amigosgsy/directory_contact_info"
+      ],
+      "text": "Bio\nAmigos a fiesta filled madhouse bursting with positivity and good times. Everyone walks in as an equ",
+      "url": "https://www.facebook.com/amigosgsy/about"
+    },
+    {
+      "section": "Category",
+      "links": [
+        "https://www.facebook.com/photo/?fbid=678579117602260&set=a.393596612767180",
+        "https://www.facebook.com/photo/?fbid=435365981923576&set=a.393596616100513&__tn__=%3C",
+        "https://www.facebook.com/amigosgsy/followers/",
+        "https://www.facebook.com/amigosgsy/following/",
+        "mailto:amigos2017@yahoo.com",
+        "https://www.facebook.com/amigosgsy/",
+        "https://www.facebook.com/amigosgsy/about",
+        "https://www.facebook.com/amigosgsy/reels_tab",
+        "https://www.facebook.com/amigosgsy/photos",
+        "https://www.facebook.com/amigosgsy/followers",
+        "https://www.facebook.com/amigosgsy",
+        "https://www.facebook.com/amigosgsy/directory_intro",
+        "https://www.facebook.com/amigosgsy/directory_category",
+        "https://www.facebook.com/amigosgsy/directory_basic_info",
+        "https://www.facebook.com/amigosgsy/directory_links",
+        "https://www.facebook.com/amigosgsy/directory_contact_info"
+      ],
+      "text": "Amigos\n2.1K followers • 19 following\nSend Email\nSearch this Page\nAmigos a fiesta filled madhouse bursting with positivity and good times. Everyone walks in as an equ\nBar\n\n · ££\nMore\nAll\nAbout\nReels\nPhotos\nFollowers\nMore\nAbout\nIntro\nCategory\nDetails\nLinks\nContact info\nCategory\nBar",
+      "url": "https://www.facebook.com/amigosgsy/directory_category"
+    },
+    {
+      "section": "Details",
+      "links": [
+        "https://www.facebook.com/photo/?fbid=678579117602260&set=a.393596612767180",
+        "https://www.facebook.com/photo/?fbid=435365981923576&set=a.393596616100513&__tn__=%3C",
+        "https://www.facebook.com/amigosgsy/followers/",
+        "https://www.facebook.com/amigosgsy/following/",
+        "mailto:amigos2017@yahoo.com",
+        "https://www.facebook.com/amigosgsy/",
+        "https://www.facebook.com/amigosgsy/about",
+        "https://www.facebook.com/amigosgsy/reels_tab",
+        "https://www.facebook.com/amigosgsy/photos",
+        "https://www.facebook.com/amigosgsy/followers",
+        "https://www.facebook.com/amigosgsy",
+        "https://www.facebook.com/amigosgsy/directory_intro",
+        "https://www.facebook.com/amigosgsy/directory_category",
+        "https://www.facebook.com/amigosgsy/directory_basic_info",
+        "https://www.facebook.com/amigosgsy/directory_links",
+        "https://www.facebook.com/amigosgsy/directory_contact_info"
+      ],
+      "text": "Rating and reviews\n100% recommend (13 reviews)\nPrice range\n££\nPrice\nAddress\n49 North Plantation, St Peter Port, Guernsey, Guernsey, GY1 2LH\nAddress\nHours\nClosed now\nHours",
+      "url": "https://www.facebook.com/amigosgsy/directory_basic_info"
+    },
+    {
+      "section": "Links",
+      "links": [
+        "https://www.facebook.com/photo/?fbid=678579117602260&set=a.393596612767180",
+        "https://www.facebook.com/photo/?fbid=435365981923576&set=a.393596616100513&__tn__=%3C",
+        "https://www.facebook.com/amigosgsy/followers/",
+        "https://www.facebook.com/amigosgsy/following/",
+        "mailto:amigos2017@yahoo.com",
+        "https://www.facebook.com/amigosgsy/",
+        "https://www.facebook.com/amigosgsy/about",
+        "https://www.facebook.com/amigosgsy/reels_tab",
+        "https://www.facebook.com/amigosgsy/photos",
+        "https://www.facebook.com/amigosgsy/followers",
+        "https://www.facebook.com/amigosgsy",
+        "https://www.facebook.com/amigosgsy/directory_intro",
+        "https://www.facebook.com/amigosgsy/directory_category",
+        "https://www.facebook.com/amigosgsy/directory_basic_info",
+        "https://www.facebook.com/amigosgsy/directory_links",
+        "https://www.facebook.com/amigosgsy/directory_contact_info"
+      ],
+      "text": "Links\namigos.gg\nWebsite",
+      "url": "https://www.facebook.com/amigosgsy/directory_links"
+    },
+    {
+      "section": "Contact info",
+      "links": [
+        "https://www.facebook.com/photo/?fbid=678579117602260&set=a.393596612767180",
+        "https://www.facebook.com/photo/?fbid=435365981923576&set=a.393596616100513&__tn__=%3C",
+        "https://www.facebook.com/amigosgsy/followers/",
+        "https://www.facebook.com/amigosgsy/following/",
+        "mailto:amigos2017@yahoo.com",
+        "https://www.facebook.com/amigosgsy/",
+        "https://www.facebook.com/amigosgsy/about",
+        "https://www.facebook.com/amigosgsy/reels_tab",
+        "https://www.facebook.com/amigosgsy/photos",
+        "https://www.facebook.com/amigosgsy/followers",
+        "https://www.facebook.com/amigosgsy",
+        "https://www.facebook.com/amigosgsy/directory_intro",
+        "https://www.facebook.com/amigosgsy/directory_category",
+        "https://www.facebook.com/amigosgsy/directory_basic_info",
+        "https://www.facebook.com/amigosgsy/directory_links",
+        "https://www.facebook.com/amigosgsy/directory_contact_info"
+      ],
+      "text": "Phone\n+44 7839 702558\nMobile\nEmail\ncristovao.santos2415@gmail.com\nEmail address",
+      "url": "https://www.facebook.com/amigosgsy/directory_contact_info"
+    }
+  ],
+  "reviews": {
+    "summary": "100% recommend (13 reviews)\nAnxo Ellis  recommends Amigos.\n\nStaff are hard working but alway have time to make a special white Bounty shot with a smile. Mucho Garcias\nHip atmosphere\n1\n1\nAmigos\n\nThursday 23 September 2021 at 15:18\n5y\n\nby author\nThanks Anthony!\nReply\nEdited",
+    "items": [
+      {
+        "text": "Staff are hard working but alway have time to make a special white Bounty shot with a smile. Mucho Garcias",
+        "author": "Anxo Ellis",
+        "recommends": true,
+        "headline": "Anxo Ellis recommends Amigos."
+      }
+    ]
+  },
+  "posts": [
+    {
+      "text": "Amigos tennerfest is back! We have been prepping hard! This year is different. We have a set amount of portions, when they are gone they are GONE!!!! So get in early and snap up a crazy deal.\nOur drinks meal basket contains 3 courses plus a bag of sweets for £15\nThis Friday and saturday will be….\nStarter - apple sourz shot\nMain course- amigos buzzball\nChoose from , werthers orginal creme caramel, solero and tropic thunder\nDessert- grandpas gravy\n the tennerfest changes weekly with new options in all courses.\ndo not miss out!\n@tennerfest See less",
+      "date": "",
+      "permalink": null,
+      "hasVideo": true,
+      "imageKeys": []
+    },
+    {
+      "text": "Get an extra large serving of spirit with a bundle of new mixers. Fuck it get a bucket! Only £14!\nSpirits include\nSmirnoff vodka\nGordans gin\nMorgans spiced gold\nJack Daniels\nTequila See less",
+      "date": "",
+      "permalink": null,
+      "hasVideo": false,
+      "imageKeys": [
+        "k2"
+      ]
+    },
+    {
+      "text": "#canyouhandletheheat",
+      "date": "",
+      "permalink": null,
+      "hasVideo": false,
+      "imageKeys": [
+        "k3"
+      ]
+    }
+  ],
+  "images": [
+    {
+      "key": "k0",
+      "file": "profile.jpg",
+      "w": 800,
+      "h": 800,
+      "uses": [
+        "profile"
+      ],
+      "fullSize": true,
+      "source": "https://www.facebook.com/photo/?fbid=435365981923576&set=a.393596616100513"
+    },
+    {
+      "key": "k1",
+      "file": "cover.png",
+      "w": 1640,
+      "h": 924,
+      "uses": [
+        "cover",
+        "photos tab"
+      ],
+      "fullSize": true,
+      "source": "https://www.facebook.com/photo/?fbid=678579117602260&set=a.393596612767180"
+    },
+    {
+      "key": "k2",
+      "file": "img-001.jpg",
+      "w": 1254,
+      "h": 1254,
+      "uses": [
+        "post 2",
+        "photos tab"
+      ],
+      "fullSize": true,
+      "source": "https://www.facebook.com/photo/?fbid=1585381756921987&set=a.393596622767179"
+    },
+    {
+      "key": "k3",
+      "file": "img-002.jpg",
+      "w": 1254,
+      "h": 1254,
+      "uses": [
+        "post 3",
+        "photos tab"
+      ],
+      "fullSize": true,
+      "source": "https://www.facebook.com/photo/?fbid=1585379696922193&set=a.393596622767179"
+    },
+    {
+      "key": "k4",
+      "file": "img-003.jpg",
+      "w": 1024,
+      "h": 1024,
+      "uses": [
+        "photos tab"
+      ],
+      "fullSize": true,
+      "source": "https://www.facebook.com/photo.php?fbid=1428969219229909&set=pb.100063505335676.-2207520000&type=3"
+    },
+    {
+      "key": "k5",
+      "file": "img-004.jpg",
+      "w": 1440,
+      "h": 1920,
+      "uses": [
+        "photos tab"
+      ],
+      "fullSize": true,
+      "source": "https://www.facebook.com/photo.php?fbid=1428878579238973&set=pb.100063505335676.-2207520000&type=3"
+    },
+    {
+      "key": "k6",
+      "file": "img-005.jpg",
+      "w": 1080,
+      "h": 1080,
+      "uses": [
+        "photos tab"
+      ],
+      "fullSize": true,
+      "source": "https://www.facebook.com/photo.php?fbid=950496190410550&set=pb.100063505335676.-2207520000&type=3"
+    },
+    {
+      "key": "k7",
+      "file": "img-006.jpg",
+      "w": 1080,
+      "h": 1080,
+      "uses": [
+        "photos tab"
+      ],
+      "fullSize": true,
+      "source": "https://www.facebook.com/photo.php?fbid=946122224181280&set=pb.100063505335676.-2207520000&type=3"
+    },
+    {
+      "key": "k8",
+      "file": "img-007.jpg",
+      "w": 1080,
+      "h": 1080,
+      "uses": [
+        "photos tab"
+      ],
+      "fullSize": true,
+      "source": "https://www.facebook.com/photo.php?fbid=863718782421625&set=pb.100063505335676.-2207520000&type=3"
+    },
+    {
+      "key": "k9",
+      "file": "img-008.jpg",
+      "w": 1080,
+      "h": 1080,
+      "uses": [
+        "photos tab"
+      ],
+      "fullSize": true,
+      "source": "https://www.facebook.com/photo.php?fbid=858660616260775&set=pb.100063505335676.-2207520000&type=3"
+    }
+  ],
+  "contacts": {
+    "phones": [
+      "+44 7839 702558"
+    ],
+    "emails": [
+      "cristovao.santos2415@gmail.com",
+      "amigos2017@yahoo.com"
+    ],
+    "websites": [
+      "https://www.bing.com/maps/default.aspx?v=2&pc=FACEBK&mid=8100&where1=49.457632800975%2C+-2.5354633272887&FORM=FBKPL1&name=49+North+Plantation%2C+St+Peter+Port%2C+Guernsey%2C+Guernsey%2C+GY1+2LH&mkt=en-GB",
+      "http://amigos.gg/"
+    ],
+    "socials": []
+  },
+  "palette": {
+    "profile": [
+      {
+        "hex": "#171717",
+        "pct": 51
+      },
+      {
+        "hex": "#373637",
+        "pct": 16
+      },
+      {
+        "hex": "#575757",
+        "pct": 11
+      },
+      {
+        "hex": "#777677",
+        "pct": 8
+      },
+      {
+        "hex": "#c3fc87",
+        "pct": 4
+      },
+      {
+        "hex": "#979797",
+        "pct": 4
+      }
+    ],
+    "cover": [
+      {
+        "hex": "#161435",
+        "pct": 56
+      },
+      {
+        "hex": "#ffffff",
+        "pct": 6
+      },
+      {
+        "hex": "#b9270a",
+        "pct": 5
+      },
+      {
+        "hex": "#e45714",
+        "pct": 4
+      },
+      {
+        "hex": "#fdb436",
+        "pct": 3
+      }
+    ]
+  },
+  "warnings": []
+}
